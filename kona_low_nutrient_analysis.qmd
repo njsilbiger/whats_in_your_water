@@ -6842,13 +6842,13 @@ pK3 <- ggplot(keel_int, aes(x = predictor, y = fit, shape = level)) +
                   size = 0.4) +
   scale_shape_manual(values = c(Low = 1, High = 16),
                      labels = c(Low = "10th pct", High = "90th pct"), name = NULL) +
-  scale_x_discrete(labels = c("Cesspool\nexposure", "Agriculture")) +
+  scale_x_discrete(labels = c("Cesspool", "Agri-\nculture")) +
   labs(x = NULL, y = expression(delta^{15}*N~"of added N"~("\u2030")), tag = "C") +
   theme_kona_paper() +
   theme(legend.position = "bottom", legend.direction = "vertical")
 
-fig_iso_keeling <- pK1 + pK2 + pK3 + plot_layout(widths = c(1, 1, 0.6))
-save_supp(fig_iso_keeling, "figS11_isotope_keeling", width = 10, height = 4.8)
+fig_iso_keeling <- pK1 + pK2 + pK3 + plot_layout(widths = c(1, 1, 0.9))
+save_fig(fig_iso_keeling, "fig_isotope_keeling", width = 11, height = 4.8)  # main-text figure
 fig_iso_keeling
 ```
 
